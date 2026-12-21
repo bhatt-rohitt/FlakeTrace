@@ -1,0 +1,28 @@
+{
+  "project": "sample-project",
+  "timestamp": "2026-12-20T20:00:00.000Z",
+  "tests": [
+    {
+      "name": "UserServiceTest.shouldCreateUser",
+      "status": "passed",
+      "durationMs": 120
+    },
+    {
+      "name": "PaymentServiceTest.shouldProcessPayment",
+      "status": "failed",
+      "durationMs": 450,
+      "error": "Connection timeout while connecting to payment gateway"
+    },
+    {
+      "name": "PaymentServiceTest.shouldProcessPayment",
+      "status": "passed",
+      "durationMs": 130
+    },
+    {
+      "name": "OrderServiceTest.shouldCreateOrder",
+      "status": "failed",
+      "durationMs": 300,
+      "error": "NullPointerException at OrderService.java:42"
+    }
+  ]
+}

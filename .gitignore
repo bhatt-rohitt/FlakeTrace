@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.tmp
+*.log
+
+# Omega runtime state
+runs/*.json
+runs/tool-journal/
+
+# OS files
+.DS_Store
+Thumbs.db
