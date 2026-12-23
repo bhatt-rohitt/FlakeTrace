@@ -217,13 +217,17 @@ const qualityTool = tool({
     const testResult = spawnSync(
   "cmd.exe",
   ["/d", "/c", "npm.cmd test"],
-      {
-        cwd: root,
-        encoding: "utf8",
-        windowsHide: true,
-        timeout: 120000,
-        shell: false
-      }
+     {
+  cwd: root,
+  encoding: "utf8",
+  windowsHide: true,
+  timeout: 120000,
+  shell: false,
+  env: {
+    SystemRoot: "C:\\Windows",
+    PATH: "C:\\Windows\\System32;C:\\Windows;C:\\Program Files\\nodejs"
+  }
+}
     );
 
     const repairPath = path.join(
