@@ -1,0 +1,101 @@
+{
+  "generatedAt": "2026-12-23T08:52:00.172Z",
+  "scout": {
+    "project": "sample-project",
+    "totalTests": 4,
+    "investigations": [
+      {
+        "testName": "PaymentServiceTest.shouldProcessPayment",
+        "totalAttempts": 2,
+        "failures": 1,
+        "passes": 1,
+        "classification": "potentially_flaky",
+        "errors": [
+          "Connection timeout while connecting to payment gateway"
+        ]
+      },
+      {
+        "testName": "OrderServiceTest.shouldCreateOrder",
+        "totalAttempts": 1,
+        "failures": 1,
+        "passes": 0,
+        "classification": "consistently_failing",
+        "errors": [
+          "NullPointerException at OrderService.java:42"
+        ]
+      }
+    ]
+  },
+  "reproduction": {
+    "totalAttempts": 5,
+    "passes": 2,
+    "failures": 3,
+    "failureRate": 0.6,
+    "classification": "potentially_flaky",
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 1\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 2,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 2\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 3,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 3\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 4,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 4\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 5,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 5\n",
+        "stderr": "Simulated connection timeout\n"
+      }
+    ]
+  },
+  "rootCause": {
+    "totalAttempts": 5,
+    "failureRate": 0.6,
+    "findings": [
+      {
+        "errorSignature": "Simulated connection timeout",
+        "occurrences": 3,
+        "failedAttempts": [
+          1,
+          3,
+          5
+        ],
+        "hypothesis": "Possible network or external service instability",
+        "recommendation": "Check service availability, network latency and timeout configuration."
+      }
+    ]
+  },
+  "repair": {
+    "status": "skipped",
+    "reason": "No actionable application-code hypothesis was found."
+  },
+  "quality": {
+    "status": "passed",
+    "exitCode": 0,
+    "stdout": "\n> flaketrace@1.0.0 test\n> node --test ./tests/payment-service.test.mjs\n\n✔ missing payment returns an empty string (1.039ms)\n✔ successful payment keeps the existing completion message (0.1743ms)\n✔ non-success payment uppercases its message (0.1338ms)\n✔ non-success payment with missing message returns an empty string (1.107ms)\n✔ non-success payment with null message returns an empty string (0.2203ms)\n✔ non-success payment with undefined message returns an empty string (0.1412ms)\nℹ tests 6\nℹ suites 0\nℹ pass 6\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 124.6044\n",
+    "stderr": "",
+    "error": null
+  }
+}
