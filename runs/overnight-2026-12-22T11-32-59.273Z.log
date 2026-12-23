@@ -1,0 +1,5948 @@
+[2026-12-22T11:32:59.274Z] Six-hour monitoring session started.
+[2026-12-22T11:32:59.277Z] Log file: C:\Users\Lenovo\Projects\FlakeTrace\runs\overnight-2026-12-22T11-32-59.273Z.log
+[2026-12-22T11:32:59.277Z] Investigation interval: 5 minutes
+[2026-12-22T11:32:59.277Z] Cycle 1: starting FlakeTrace investigation
+Starting a new FlakeTrace investigation...
+Omega event: workflow.started {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: undefined,
+  nodeId: undefined
+}
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: 0,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: 0,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 0
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: 1,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Scout completed { investigations: 2 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: 1,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 1
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: 2,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Attempt 1: failed (exit: 1)
+Attempt 2: passed (exit: 0)
+Attempt 3: failed (exit: 1)
+Attempt 4: passed (exit: 0)
+Attempt 5: failed (exit: 1)
+Reproduction completed { attempts: 5, failures: 3, classification: 'potentially_flaky' }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: 2,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 2
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: 3,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Root-cause analysis completed { findings: 1 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: 3,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 3
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: 4,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Tirion repair skipped {
+  status: 'skipped',
+  reason: 'No actionable application-code hypothesis was found.'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: 4,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 4
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: 5,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Quality verification completed { status: 'passed', exitCode: 0 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: 5,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 5
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: 6,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 6
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: finished Superstep: 6
+Omega event: workflow.finished {
+  workflowRunId: 'workflow_run_9deccbaa-6fa1-4f56-a950-ad907425de93',
+  superstep: undefined,
+  nodeId: undefined
+}
+
+Workflow status: succeeded
+Morning report: {
+  "generatedAt": "2026-12-22T11:33:03.273Z",
+  "scout": {
+    "project": "sample-project",
+    "totalTests": 4,
+    "investigations": [
+      {
+        "testName": "PaymentServiceTest.shouldProcessPayment",
+        "totalAttempts": 2,
+        "failures": 1,
+        "passes": 1,
+        "classification": "potentially_flaky",
+        "errors": [
+          "Connection timeout while connecting to payment gateway"
+        ]
+      },
+      {
+        "testName": "OrderServiceTest.shouldCreateOrder",
+        "totalAttempts": 1,
+        "failures": 1,
+        "passes": 0,
+        "classification": "consistently_failing",
+        "errors": [
+          "NullPointerException at OrderService.java:42"
+        ]
+      }
+    ]
+  },
+  "reproduction": {
+    "totalAttempts": 5,
+    "passes": 2,
+    "failures": 3,
+    "failureRate": 0.6,
+    "classification": "potentially_flaky",
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 1\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 2,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 2\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 3,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 3\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 4,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 4\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 5,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 5\n",
+        "stderr": "Simulated connection timeout\n"
+      }
+    ]
+  },
+  "rootCause": {
+    "totalAttempts": 5,
+    "failureRate": 0.6,
+    "findings": [
+      {
+        "errorSignature": "Simulated connection timeout",
+        "occurrences": 3,
+        "failedAttempts": [
+          1,
+          3,
+          5
+        ],
+        "hypothesis": "Possible network or external service instability",
+        "recommendation": "Check service availability, network latency and timeout configuration."
+      }
+    ]
+  },
+  "repair": {
+    "status": "skipped",
+    "reason": "No actionable application-code hypothesis was found."
+  },
+  "quality": {
+    "status": "passed",
+    "exitCode": 0,
+    "stdout": "\n> flaketrace@1.0.0 test\n> node --test ./tests/payment-service.test.mjs\n\n✔ missing payment returns an empty string (0.9056ms)\n✔ successful payment keeps the existing completion message (0.1364ms)\n✔ non-success payment uppercases its message (0.1028ms)\n✔ non-success payment with missing message returns an empty string (1.1453ms)\n✔ non-success payment with null message returns an empty string (0.2016ms)\n✔ non-success payment with undefined message returns an empty string (0.1196ms)\nℹ tests 6\nℹ suites 0\nℹ pass 6\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 94.3128\n",
+    "stderr": "",
+    "error": null
+  }
+}
+Full investigation finished { status: 'succeeded' }
+[2026-12-22T11:33:03.344Z] Cycle 1: exit=0, qualityPassed=true, signal=null
+[2026-12-22T11:38:03.352Z] Cycle 2: starting FlakeTrace investigation
+Starting a new FlakeTrace investigation...
+Omega event: workflow.started {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: undefined,
+  nodeId: undefined
+}
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: 0,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: 0,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 0
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: 1,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Scout completed { investigations: 2 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: 1,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 1
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: 2,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Attempt 1: failed (exit: 1)
+Attempt 2: passed (exit: 0)
+Attempt 3: failed (exit: 1)
+Attempt 4: passed (exit: 0)
+Attempt 5: failed (exit: 1)
+Reproduction completed { attempts: 5, failures: 3, classification: 'potentially_flaky' }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: 2,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 2
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: 3,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Root-cause analysis completed { findings: 1 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: 3,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 3
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: 4,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Tirion repair skipped {
+  status: 'skipped',
+  reason: 'No actionable application-code hypothesis was found.'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: 4,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 4
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: 5,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Quality verification completed { status: 'passed', exitCode: 0 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: 5,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 5
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: 6,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 6
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: finished Superstep: 6
+Omega event: workflow.finished {
+  workflowRunId: 'workflow_run_39518a3f-2c26-45c7-89ae-3ea269ae906c',
+  superstep: undefined,
+  nodeId: undefined
+}
+
+Workflow status: succeeded
+Morning report: {
+  "generatedAt": "2026-12-22T11:38:09.995Z",
+  "scout": {
+    "project": "sample-project",
+    "totalTests": 4,
+    "investigations": [
+      {
+        "testName": "PaymentServiceTest.shouldProcessPayment",
+        "totalAttempts": 2,
+        "failures": 1,
+        "passes": 1,
+        "classification": "potentially_flaky",
+        "errors": [
+          "Connection timeout while connecting to payment gateway"
+        ]
+      },
+      {
+        "testName": "OrderServiceTest.shouldCreateOrder",
+        "totalAttempts": 1,
+        "failures": 1,
+        "passes": 0,
+        "classification": "consistently_failing",
+        "errors": [
+          "NullPointerException at OrderService.java:42"
+        ]
+      }
+    ]
+  },
+  "reproduction": {
+    "totalAttempts": 5,
+    "passes": 2,
+    "failures": 3,
+    "failureRate": 0.6,
+    "classification": "potentially_flaky",
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 1\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 2,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 2\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 3,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 3\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 4,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 4\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 5,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 5\n",
+        "stderr": "Simulated connection timeout\n"
+      }
+    ]
+  },
+  "rootCause": {
+    "totalAttempts": 5,
+    "failureRate": 0.6,
+    "findings": [
+      {
+        "errorSignature": "Simulated connection timeout",
+        "occurrences": 3,
+        "failedAttempts": [
+          1,
+          3,
+          5
+        ],
+        "hypothesis": "Possible network or external service instability",
+        "recommendation": "Check service availability, network latency and timeout configuration."
+      }
+    ]
+  },
+  "repair": {
+    "status": "skipped",
+    "reason": "No actionable application-code hypothesis was found."
+  },
+  "quality": {
+    "status": "passed",
+    "exitCode": 0,
+    "stdout": "\n> flaketrace@1.0.0 test\n> node --test ./tests/payment-service.test.mjs\n\n✔ missing payment returns an empty string (1.716ms)\n✔ successful payment keeps the existing completion message (0.3134ms)\n✔ non-success payment uppercases its message (0.2637ms)\n✔ non-success payment with missing message returns an empty string (1.8065ms)\n✔ non-success payment with null message returns an empty string (0.3548ms)\n✔ non-success payment with undefined message returns an empty string (0.3668ms)\nℹ tests 6\nℹ suites 0\nℹ pass 6\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 173.6819\n",
+    "stderr": "",
+    "error": null
+  }
+}
+Full investigation finished { status: 'succeeded' }
+[2026-12-22T11:38:10.127Z] Cycle 2: exit=0, qualityPassed=true, signal=null
+[2026-12-22T11:43:10.140Z] Cycle 3: starting FlakeTrace investigation
+Starting a new FlakeTrace investigation...
+Omega event: workflow.started {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: undefined,
+  nodeId: undefined
+}
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: 0,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: 0,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 0
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: 1,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Scout completed { investigations: 2 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: 1,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 1
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: 2,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Attempt 1: failed (exit: 1)
+Attempt 2: passed (exit: 0)
+Attempt 3: failed (exit: 1)
+Attempt 4: passed (exit: 0)
+Attempt 5: failed (exit: 1)
+Reproduction completed { attempts: 5, failures: 3, classification: 'potentially_flaky' }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: 2,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 2
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: 3,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Root-cause analysis completed { findings: 1 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: 3,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 3
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: 4,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Tirion repair skipped {
+  status: 'skipped',
+  reason: 'No actionable application-code hypothesis was found.'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: 4,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 4
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: 5,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Quality verification completed { status: 'passed', exitCode: 0 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: 5,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 5
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: 6,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 6
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: finished Superstep: 6
+Omega event: workflow.finished {
+  workflowRunId: 'workflow_run_846003b9-9bb0-4583-a4cf-e9f2d632deab',
+  superstep: undefined,
+  nodeId: undefined
+}
+
+Workflow status: succeeded
+Morning report: {
+  "generatedAt": "2026-12-22T11:43:16.655Z",
+  "scout": {
+    "project": "sample-project",
+    "totalTests": 4,
+    "investigations": [
+      {
+        "testName": "PaymentServiceTest.shouldProcessPayment",
+        "totalAttempts": 2,
+        "failures": 1,
+        "passes": 1,
+        "classification": "potentially_flaky",
+        "errors": [
+          "Connection timeout while connecting to payment gateway"
+        ]
+      },
+      {
+        "testName": "OrderServiceTest.shouldCreateOrder",
+        "totalAttempts": 1,
+        "failures": 1,
+        "passes": 0,
+        "classification": "consistently_failing",
+        "errors": [
+          "NullPointerException at OrderService.java:42"
+        ]
+      }
+    ]
+  },
+  "reproduction": {
+    "totalAttempts": 5,
+    "passes": 2,
+    "failures": 3,
+    "failureRate": 0.6,
+    "classification": "potentially_flaky",
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 1\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 2,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 2\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 3,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 3\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 4,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 4\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 5,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 5\n",
+        "stderr": "Simulated connection timeout\n"
+      }
+    ]
+  },
+  "rootCause": {
+    "totalAttempts": 5,
+    "failureRate": 0.6,
+    "findings": [
+      {
+        "errorSignature": "Simulated connection timeout",
+        "occurrences": 3,
+        "failedAttempts": [
+          1,
+          3,
+          5
+        ],
+        "hypothesis": "Possible network or external service instability",
+        "recommendation": "Check service availability, network latency and timeout configuration."
+      }
+    ]
+  },
+  "repair": {
+    "status": "skipped",
+    "reason": "No actionable application-code hypothesis was found."
+  },
+  "quality": {
+    "status": "passed",
+    "exitCode": 0,
+    "stdout": "\n> flaketrace@1.0.0 test\n> node --test ./tests/payment-service.test.mjs\n\n✔ missing payment returns an empty string (1.6575ms)\n✔ successful payment keeps the existing completion message (0.2749ms)\n✔ non-success payment uppercases its message (0.1984ms)\n✔ non-success payment with missing message returns an empty string (1.6309ms)\n✔ non-success payment with null message returns an empty string (0.2998ms)\n✔ non-success payment with undefined message returns an empty string (0.2756ms)\nℹ tests 6\nℹ suites 0\nℹ pass 6\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 169.896\n",
+    "stderr": "",
+    "error": null
+  }
+}
+Full investigation finished { status: 'succeeded' }
+[2026-12-22T11:43:16.782Z] Cycle 3: exit=0, qualityPassed=true, signal=null
+[2026-12-22T12:00:11.420Z] Cycle 4: starting FlakeTrace investigation
+Starting a new FlakeTrace investigation...
+Omega event: workflow.started {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: undefined,
+  nodeId: undefined
+}
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: 0,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: 0,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 0
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: 1,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Scout completed { investigations: 2 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: 1,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 1
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: 2,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Attempt 1: failed (exit: 1)
+Attempt 2: passed (exit: 0)
+Attempt 3: failed (exit: 1)
+Attempt 4: passed (exit: 0)
+Attempt 5: failed (exit: 1)
+Reproduction completed { attempts: 5, failures: 3, classification: 'potentially_flaky' }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: 2,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 2
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: 3,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Root-cause analysis completed { findings: 1 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: 3,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 3
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: 4,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Tirion repair skipped {
+  status: 'skipped',
+  reason: 'No actionable application-code hypothesis was found.'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: 4,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 4
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: 5,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Quality verification completed { status: 'passed', exitCode: 0 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: 5,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 5
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: 6,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 6
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: finished Superstep: 6
+Omega event: workflow.finished {
+  workflowRunId: 'workflow_run_e93acebd-1524-4800-98e5-1871ff2deca4',
+  superstep: undefined,
+  nodeId: undefined
+}
+
+Workflow status: succeeded
+Morning report: {
+  "generatedAt": "2026-12-22T12:00:20.036Z",
+  "scout": {
+    "project": "sample-project",
+    "totalTests": 4,
+    "investigations": [
+      {
+        "testName": "PaymentServiceTest.shouldProcessPayment",
+        "totalAttempts": 2,
+        "failures": 1,
+        "passes": 1,
+        "classification": "potentially_flaky",
+        "errors": [
+          "Connection timeout while connecting to payment gateway"
+        ]
+      },
+      {
+        "testName": "OrderServiceTest.shouldCreateOrder",
+        "totalAttempts": 1,
+        "failures": 1,
+        "passes": 0,
+        "classification": "consistently_failing",
+        "errors": [
+          "NullPointerException at OrderService.java:42"
+        ]
+      }
+    ]
+  },
+  "reproduction": {
+    "totalAttempts": 5,
+    "passes": 2,
+    "failures": 3,
+    "failureRate": 0.6,
+    "classification": "potentially_flaky",
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 1\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 2,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 2\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 3,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 3\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 4,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 4\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 5,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 5\n",
+        "stderr": "Simulated connection timeout\n"
+      }
+    ]
+  },
+  "rootCause": {
+    "totalAttempts": 5,
+    "failureRate": 0.6,
+    "findings": [
+      {
+        "errorSignature": "Simulated connection timeout",
+        "occurrences": 3,
+        "failedAttempts": [
+          1,
+          3,
+          5
+        ],
+        "hypothesis": "Possible network or external service instability",
+        "recommendation": "Check service availability, network latency and timeout configuration."
+      }
+    ]
+  },
+  "repair": {
+    "status": "skipped",
+    "reason": "No actionable application-code hypothesis was found."
+  },
+  "quality": {
+    "status": "passed",
+    "exitCode": 0,
+    "stdout": "\n> flaketrace@1.0.0 test\n> node --test ./tests/payment-service.test.mjs\n\n✔ missing payment returns an empty string (1.5074ms)\n✔ successful payment keeps the existing completion message (0.2446ms)\n✔ non-success payment uppercases its message (0.1956ms)\n✔ non-success payment with missing message returns an empty string (1.7751ms)\n✔ non-success payment with null message returns an empty string (0.3105ms)\n✔ non-success payment with undefined message returns an empty string (0.2788ms)\nℹ tests 6\nℹ suites 0\nℹ pass 6\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 165.3431\n",
+    "stderr": "",
+    "error": null
+  }
+}
+Full investigation finished { status: 'succeeded' }
+[2026-12-22T12:00:20.174Z] Cycle 4: exit=0, qualityPassed=true, signal=null
+[2026-12-22T12:05:20.183Z] Cycle 5: starting FlakeTrace investigation
+Starting a new FlakeTrace investigation...
+Omega event: workflow.started {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: undefined,
+  nodeId: undefined
+}
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: 0,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: 0,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 0
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: 1,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Scout completed { investigations: 2 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: 1,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 1
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: 2,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Attempt 1: failed (exit: 1)
+Attempt 2: passed (exit: 0)
+Attempt 3: failed (exit: 1)
+Attempt 4: passed (exit: 0)
+Attempt 5: failed (exit: 1)
+Reproduction completed { attempts: 5, failures: 3, classification: 'potentially_flaky' }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: 2,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 2
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: 3,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Root-cause analysis completed { findings: 1 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: 3,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 3
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: 4,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Tirion repair skipped {
+  status: 'skipped',
+  reason: 'No actionable application-code hypothesis was found.'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: 4,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 4
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: 5,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Quality verification completed { status: 'passed', exitCode: 0 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: 5,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 5
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: 6,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 6
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: finished Superstep: 6
+Omega event: workflow.finished {
+  workflowRunId: 'workflow_run_66266aec-18b9-4b0a-8511-5b184c6140a8',
+  superstep: undefined,
+  nodeId: undefined
+}
+
+Workflow status: succeeded
+Morning report: {
+  "generatedAt": "2026-12-22T12:05:25.265Z",
+  "scout": {
+    "project": "sample-project",
+    "totalTests": 4,
+    "investigations": [
+      {
+        "testName": "PaymentServiceTest.shouldProcessPayment",
+        "totalAttempts": 2,
+        "failures": 1,
+        "passes": 1,
+        "classification": "potentially_flaky",
+        "errors": [
+          "Connection timeout while connecting to payment gateway"
+        ]
+      },
+      {
+        "testName": "OrderServiceTest.shouldCreateOrder",
+        "totalAttempts": 1,
+        "failures": 1,
+        "passes": 0,
+        "classification": "consistently_failing",
+        "errors": [
+          "NullPointerException at OrderService.java:42"
+        ]
+      }
+    ]
+  },
+  "reproduction": {
+    "totalAttempts": 5,
+    "passes": 2,
+    "failures": 3,
+    "failureRate": 0.6,
+    "classification": "potentially_flaky",
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 1\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 2,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 2\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 3,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 3\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 4,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 4\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 5,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 5\n",
+        "stderr": "Simulated connection timeout\n"
+      }
+    ]
+  },
+  "rootCause": {
+    "totalAttempts": 5,
+    "failureRate": 0.6,
+    "findings": [
+      {
+        "errorSignature": "Simulated connection timeout",
+        "occurrences": 3,
+        "failedAttempts": [
+          1,
+          3,
+          5
+        ],
+        "hypothesis": "Possible network or external service instability",
+        "recommendation": "Check service availability, network latency and timeout configuration."
+      }
+    ]
+  },
+  "repair": {
+    "status": "skipped",
+    "reason": "No actionable application-code hypothesis was found."
+  },
+  "quality": {
+    "status": "passed",
+    "exitCode": 0,
+    "stdout": "\n> flaketrace@1.0.0 test\n> node --test ./tests/payment-service.test.mjs\n\n✔ missing payment returns an empty string (1.2804ms)\n✔ successful payment keeps the existing completion message (0.313ms)\n✔ non-success payment uppercases its message (0.1485ms)\n✔ non-success payment with missing message returns an empty string (1.7297ms)\n✔ non-success payment with null message returns an empty string (0.3807ms)\n✔ non-success payment with undefined message returns an empty string (0.2122ms)\nℹ tests 6\nℹ suites 0\nℹ pass 6\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 133.1803\n",
+    "stderr": "",
+    "error": null
+  }
+}
+Full investigation finished { status: 'succeeded' }
+[2026-12-22T12:05:25.384Z] Cycle 5: exit=0, qualityPassed=true, signal=null
+[2026-12-22T12:10:25.385Z] Cycle 6: starting FlakeTrace investigation
+Starting a new FlakeTrace investigation...
+Omega event: workflow.started {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: undefined,
+  nodeId: undefined
+}
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: 0,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: 0,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 0
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: 1,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Scout completed { investigations: 2 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: 1,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 1
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: 2,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Attempt 1: failed (exit: 1)
+Attempt 2: passed (exit: 0)
+Attempt 3: failed (exit: 1)
+Attempt 4: passed (exit: 0)
+Attempt 5: failed (exit: 1)
+Reproduction completed { attempts: 5, failures: 3, classification: 'potentially_flaky' }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: 2,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 2
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: 3,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Root-cause analysis completed { findings: 1 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: 3,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 3
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: 4,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Tirion repair skipped {
+  status: 'skipped',
+  reason: 'No actionable application-code hypothesis was found.'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: 4,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 4
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: 5,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Quality verification completed { status: 'passed', exitCode: 0 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: 5,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 5
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: 6,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 6
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: finished Superstep: 6
+Omega event: workflow.finished {
+  workflowRunId: 'workflow_run_6e5a2857-2870-4735-bdda-81586e448d25',
+  superstep: undefined,
+  nodeId: undefined
+}
+
+Workflow status: succeeded
+Morning report: {
+  "generatedAt": "2026-12-22T12:10:31.629Z",
+  "scout": {
+    "project": "sample-project",
+    "totalTests": 4,
+    "investigations": [
+      {
+        "testName": "PaymentServiceTest.shouldProcessPayment",
+        "totalAttempts": 2,
+        "failures": 1,
+        "passes": 1,
+        "classification": "potentially_flaky",
+        "errors": [
+          "Connection timeout while connecting to payment gateway"
+        ]
+      },
+      {
+        "testName": "OrderServiceTest.shouldCreateOrder",
+        "totalAttempts": 1,
+        "failures": 1,
+        "passes": 0,
+        "classification": "consistently_failing",
+        "errors": [
+          "NullPointerException at OrderService.java:42"
+        ]
+      }
+    ]
+  },
+  "reproduction": {
+    "totalAttempts": 5,
+    "passes": 2,
+    "failures": 3,
+    "failureRate": 0.6,
+    "classification": "potentially_flaky",
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 1\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 2,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 2\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 3,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 3\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 4,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 4\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 5,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 5\n",
+        "stderr": "Simulated connection timeout\n"
+      }
+    ]
+  },
+  "rootCause": {
+    "totalAttempts": 5,
+    "failureRate": 0.6,
+    "findings": [
+      {
+        "errorSignature": "Simulated connection timeout",
+        "occurrences": 3,
+        "failedAttempts": [
+          1,
+          3,
+          5
+        ],
+        "hypothesis": "Possible network or external service instability",
+        "recommendation": "Check service availability, network latency and timeout configuration."
+      }
+    ]
+  },
+  "repair": {
+    "status": "skipped",
+    "reason": "No actionable application-code hypothesis was found."
+  },
+  "quality": {
+    "status": "passed",
+    "exitCode": 0,
+    "stdout": "\n> flaketrace@1.0.0 test\n> node --test ./tests/payment-service.test.mjs\n\n✔ missing payment returns an empty string (1.924ms)\n✔ successful payment keeps the existing completion message (0.28ms)\n✔ non-success payment uppercases its message (0.2001ms)\n✔ non-success payment with missing message returns an empty string (1.5744ms)\n✔ non-success payment with null message returns an empty string (0.301ms)\n✔ non-success payment with undefined message returns an empty string (0.2664ms)\nℹ tests 6\nℹ suites 0\nℹ pass 6\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 173.0517\n",
+    "stderr": "",
+    "error": null
+  }
+}
+Full investigation finished { status: 'succeeded' }
+[2026-12-22T12:10:31.754Z] Cycle 6: exit=0, qualityPassed=true, signal=null
+[2026-12-22T12:15:31.765Z] Cycle 7: starting FlakeTrace investigation
+Starting a new FlakeTrace investigation...
+Omega event: workflow.started {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: undefined,
+  nodeId: undefined
+}
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: 0,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: 0,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 0
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: 1,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Scout completed { investigations: 2 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: 1,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 1
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: 2,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Attempt 1: failed (exit: 1)
+Attempt 2: passed (exit: 0)
+Attempt 3: failed (exit: 1)
+Attempt 4: passed (exit: 0)
+Attempt 5: failed (exit: 1)
+Reproduction completed { attempts: 5, failures: 3, classification: 'potentially_flaky' }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: 2,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 2
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: 3,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Root-cause analysis completed { findings: 1 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: 3,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 3
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: 4,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Tirion repair skipped {
+  status: 'skipped',
+  reason: 'No actionable application-code hypothesis was found.'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: 4,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 4
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: 5,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Quality verification completed { status: 'passed', exitCode: 0 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: 5,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 5
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: 6,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 6
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: finished Superstep: 6
+Omega event: workflow.finished {
+  workflowRunId: 'workflow_run_c28f5cdc-bd4e-4ab8-ae99-3136989e51d6',
+  superstep: undefined,
+  nodeId: undefined
+}
+
+Workflow status: succeeded
+Morning report: {
+  "generatedAt": "2026-12-22T12:15:38.233Z",
+  "scout": {
+    "project": "sample-project",
+    "totalTests": 4,
+    "investigations": [
+      {
+        "testName": "PaymentServiceTest.shouldProcessPayment",
+        "totalAttempts": 2,
+        "failures": 1,
+        "passes": 1,
+        "classification": "potentially_flaky",
+        "errors": [
+          "Connection timeout while connecting to payment gateway"
+        ]
+      },
+      {
+        "testName": "OrderServiceTest.shouldCreateOrder",
+        "totalAttempts": 1,
+        "failures": 1,
+        "passes": 0,
+        "classification": "consistently_failing",
+        "errors": [
+          "NullPointerException at OrderService.java:42"
+        ]
+      }
+    ]
+  },
+  "reproduction": {
+    "totalAttempts": 5,
+    "passes": 2,
+    "failures": 3,
+    "failureRate": 0.6,
+    "classification": "potentially_flaky",
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 1\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 2,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 2\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 3,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 3\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 4,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 4\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 5,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 5\n",
+        "stderr": "Simulated connection timeout\n"
+      }
+    ]
+  },
+  "rootCause": {
+    "totalAttempts": 5,
+    "failureRate": 0.6,
+    "findings": [
+      {
+        "errorSignature": "Simulated connection timeout",
+        "occurrences": 3,
+        "failedAttempts": [
+          1,
+          3,
+          5
+        ],
+        "hypothesis": "Possible network or external service instability",
+        "recommendation": "Check service availability, network latency and timeout configuration."
+      }
+    ]
+  },
+  "repair": {
+    "status": "skipped",
+    "reason": "No actionable application-code hypothesis was found."
+  },
+  "quality": {
+    "status": "passed",
+    "exitCode": 0,
+    "stdout": "\n> flaketrace@1.0.0 test\n> node --test ./tests/payment-service.test.mjs\n\n✔ missing payment returns an empty string (1.4817ms)\n✔ successful payment keeps the existing completion message (0.2859ms)\n✔ non-success payment uppercases its message (0.1946ms)\n✔ non-success payment with missing message returns an empty string (1.6809ms)\n✔ non-success payment with null message returns an empty string (0.3209ms)\n✔ non-success payment with undefined message returns an empty string (0.3504ms)\nℹ tests 6\nℹ suites 0\nℹ pass 6\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 161.4432\n",
+    "stderr": "",
+    "error": null
+  }
+}
+Full investigation finished { status: 'succeeded' }
+[2026-12-22T12:15:38.371Z] Cycle 7: exit=0, qualityPassed=true, signal=null
+[2026-12-22T12:20:38.373Z] Cycle 8: starting FlakeTrace investigation
+Starting a new FlakeTrace investigation...
+Omega event: workflow.started {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: undefined,
+  nodeId: undefined
+}
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: 0,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: 0,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 0
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: 1,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Scout completed { investigations: 2 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: 1,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 1
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: 2,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Attempt 1: failed (exit: 1)
+Attempt 2: passed (exit: 0)
+Attempt 3: failed (exit: 1)
+Attempt 4: passed (exit: 0)
+Attempt 5: failed (exit: 1)
+Reproduction completed { attempts: 5, failures: 3, classification: 'potentially_flaky' }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: 2,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 2
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: 3,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Root-cause analysis completed { findings: 1 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: 3,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 3
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: 4,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Tirion repair skipped {
+  status: 'skipped',
+  reason: 'No actionable application-code hypothesis was found.'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: 4,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 4
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: 5,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Quality verification completed { status: 'passed', exitCode: 0 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: 5,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 5
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: 6,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 6
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: finished Superstep: 6
+Omega event: workflow.finished {
+  workflowRunId: 'workflow_run_dd9878aa-e367-49b5-9a92-51c96346c7af',
+  superstep: undefined,
+  nodeId: undefined
+}
+
+Workflow status: succeeded
+Morning report: {
+  "generatedAt": "2026-12-22T12:20:44.796Z",
+  "scout": {
+    "project": "sample-project",
+    "totalTests": 4,
+    "investigations": [
+      {
+        "testName": "PaymentServiceTest.shouldProcessPayment",
+        "totalAttempts": 2,
+        "failures": 1,
+        "passes": 1,
+        "classification": "potentially_flaky",
+        "errors": [
+          "Connection timeout while connecting to payment gateway"
+        ]
+      },
+      {
+        "testName": "OrderServiceTest.shouldCreateOrder",
+        "totalAttempts": 1,
+        "failures": 1,
+        "passes": 0,
+        "classification": "consistently_failing",
+        "errors": [
+          "NullPointerException at OrderService.java:42"
+        ]
+      }
+    ]
+  },
+  "reproduction": {
+    "totalAttempts": 5,
+    "passes": 2,
+    "failures": 3,
+    "failureRate": 0.6,
+    "classification": "potentially_flaky",
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 1\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 2,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 2\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 3,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 3\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 4,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 4\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 5,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 5\n",
+        "stderr": "Simulated connection timeout\n"
+      }
+    ]
+  },
+  "rootCause": {
+    "totalAttempts": 5,
+    "failureRate": 0.6,
+    "findings": [
+      {
+        "errorSignature": "Simulated connection timeout",
+        "occurrences": 3,
+        "failedAttempts": [
+          1,
+          3,
+          5
+        ],
+        "hypothesis": "Possible network or external service instability",
+        "recommendation": "Check service availability, network latency and timeout configuration."
+      }
+    ]
+  },
+  "repair": {
+    "status": "skipped",
+    "reason": "No actionable application-code hypothesis was found."
+  },
+  "quality": {
+    "status": "passed",
+    "exitCode": 0,
+    "stdout": "\n> flaketrace@1.0.0 test\n> node --test ./tests/payment-service.test.mjs\n\n✔ missing payment returns an empty string (1.6428ms)\n✔ successful payment keeps the existing completion message (0.2775ms)\n✔ non-success payment uppercases its message (0.1997ms)\n✔ non-success payment with missing message returns an empty string (1.6592ms)\n✔ non-success payment with null message returns an empty string (0.3128ms)\n✔ non-success payment with undefined message returns an empty string (0.2742ms)\nℹ tests 6\nℹ suites 0\nℹ pass 6\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 171.3105\n",
+    "stderr": "",
+    "error": null
+  }
+}
+Full investigation finished { status: 'succeeded' }
+[2026-12-22T12:20:44.920Z] Cycle 8: exit=0, qualityPassed=true, signal=null
+[2026-12-22T12:25:44.920Z] Cycle 9: starting FlakeTrace investigation
+Starting a new FlakeTrace investigation...
+Omega event: workflow.started {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: undefined,
+  nodeId: undefined
+}
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: 0,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: 0,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 0
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: 1,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Scout completed { investigations: 2 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: 1,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 1
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: 2,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Attempt 1: failed (exit: 1)
+Attempt 2: passed (exit: 0)
+Attempt 3: failed (exit: 1)
+Attempt 4: passed (exit: 0)
+Attempt 5: failed (exit: 1)
+Reproduction completed { attempts: 5, failures: 3, classification: 'potentially_flaky' }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: 2,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 2
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: 3,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Root-cause analysis completed { findings: 1 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: 3,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 3
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: 4,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Tirion repair skipped {
+  status: 'skipped',
+  reason: 'No actionable application-code hypothesis was found.'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: 4,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 4
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: 5,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Quality verification completed { status: 'passed', exitCode: 0 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: 5,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 5
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: 6,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 6
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: finished Superstep: 6
+Omega event: workflow.finished {
+  workflowRunId: 'workflow_run_5fe5a081-61cd-432d-99c1-c1809bcb349a',
+  superstep: undefined,
+  nodeId: undefined
+}
+
+Workflow status: succeeded
+Morning report: {
+  "generatedAt": "2026-12-22T12:25:51.367Z",
+  "scout": {
+    "project": "sample-project",
+    "totalTests": 4,
+    "investigations": [
+      {
+        "testName": "PaymentServiceTest.shouldProcessPayment",
+        "totalAttempts": 2,
+        "failures": 1,
+        "passes": 1,
+        "classification": "potentially_flaky",
+        "errors": [
+          "Connection timeout while connecting to payment gateway"
+        ]
+      },
+      {
+        "testName": "OrderServiceTest.shouldCreateOrder",
+        "totalAttempts": 1,
+        "failures": 1,
+        "passes": 0,
+        "classification": "consistently_failing",
+        "errors": [
+          "NullPointerException at OrderService.java:42"
+        ]
+      }
+    ]
+  },
+  "reproduction": {
+    "totalAttempts": 5,
+    "passes": 2,
+    "failures": 3,
+    "failureRate": 0.6,
+    "classification": "potentially_flaky",
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 1\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 2,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 2\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 3,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 3\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 4,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 4\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 5,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 5\n",
+        "stderr": "Simulated connection timeout\n"
+      }
+    ]
+  },
+  "rootCause": {
+    "totalAttempts": 5,
+    "failureRate": 0.6,
+    "findings": [
+      {
+        "errorSignature": "Simulated connection timeout",
+        "occurrences": 3,
+        "failedAttempts": [
+          1,
+          3,
+          5
+        ],
+        "hypothesis": "Possible network or external service instability",
+        "recommendation": "Check service availability, network latency and timeout configuration."
+      }
+    ]
+  },
+  "repair": {
+    "status": "skipped",
+    "reason": "No actionable application-code hypothesis was found."
+  },
+  "quality": {
+    "status": "passed",
+    "exitCode": 0,
+    "stdout": "\n> flaketrace@1.0.0 test\n> node --test ./tests/payment-service.test.mjs\n\n✔ missing payment returns an empty string (1.4835ms)\n✔ successful payment keeps the existing completion message (0.2393ms)\n✔ non-success payment uppercases its message (0.228ms)\n✔ non-success payment with missing message returns an empty string (1.8211ms)\n✔ non-success payment with null message returns an empty string (0.3169ms)\n✔ non-success payment with undefined message returns an empty string (0.2762ms)\nℹ tests 6\nℹ suites 0\nℹ pass 6\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 167.5643\n",
+    "stderr": "",
+    "error": null
+  }
+}
+Full investigation finished { status: 'succeeded' }
+[2026-12-22T12:25:51.531Z] Cycle 9: exit=0, qualityPassed=true, signal=null
+[2026-12-22T12:30:51.532Z] Cycle 10: starting FlakeTrace investigation
+Starting a new FlakeTrace investigation...
+Omega event: workflow.started {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: undefined,
+  nodeId: undefined
+}
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: 0,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: 0,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 0
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: 1,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Scout completed { investigations: 2 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: 1,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 1
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: 2,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Attempt 1: failed (exit: 1)
+Attempt 2: passed (exit: 0)
+Attempt 3: failed (exit: 1)
+Attempt 4: passed (exit: 0)
+Attempt 5: failed (exit: 1)
+Reproduction completed { attempts: 5, failures: 3, classification: 'potentially_flaky' }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: 2,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 2
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: 3,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Root-cause analysis completed { findings: 1 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: 3,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 3
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: 4,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Tirion repair skipped {
+  status: 'skipped',
+  reason: 'No actionable application-code hypothesis was found.'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: 4,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 4
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: 5,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Quality verification completed { status: 'passed', exitCode: 0 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: 5,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 5
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: 6,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 6
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: finished Superstep: 6
+Omega event: workflow.finished {
+  workflowRunId: 'workflow_run_d71d5263-0a15-4594-8d08-f1db2fbe8356',
+  superstep: undefined,
+  nodeId: undefined
+}
+
+Workflow status: succeeded
+Morning report: {
+  "generatedAt": "2026-12-22T12:30:58.345Z",
+  "scout": {
+    "project": "sample-project",
+    "totalTests": 4,
+    "investigations": [
+      {
+        "testName": "PaymentServiceTest.shouldProcessPayment",
+        "totalAttempts": 2,
+        "failures": 1,
+        "passes": 1,
+        "classification": "potentially_flaky",
+        "errors": [
+          "Connection timeout while connecting to payment gateway"
+        ]
+      },
+      {
+        "testName": "OrderServiceTest.shouldCreateOrder",
+        "totalAttempts": 1,
+        "failures": 1,
+        "passes": 0,
+        "classification": "consistently_failing",
+        "errors": [
+          "NullPointerException at OrderService.java:42"
+        ]
+      }
+    ]
+  },
+  "reproduction": {
+    "totalAttempts": 5,
+    "passes": 2,
+    "failures": 3,
+    "failureRate": 0.6,
+    "classification": "potentially_flaky",
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 1\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 2,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 2\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 3,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 3\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 4,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 4\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 5,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 5\n",
+        "stderr": "Simulated connection timeout\n"
+      }
+    ]
+  },
+  "rootCause": {
+    "totalAttempts": 5,
+    "failureRate": 0.6,
+    "findings": [
+      {
+        "errorSignature": "Simulated connection timeout",
+        "occurrences": 3,
+        "failedAttempts": [
+          1,
+          3,
+          5
+        ],
+        "hypothesis": "Possible network or external service instability",
+        "recommendation": "Check service availability, network latency and timeout configuration."
+      }
+    ]
+  },
+  "repair": {
+    "status": "skipped",
+    "reason": "No actionable application-code hypothesis was found."
+  },
+  "quality": {
+    "status": "passed",
+    "exitCode": 0,
+    "stdout": "\n> flaketrace@1.0.0 test\n> node --test ./tests/payment-service.test.mjs\n\n✔ missing payment returns an empty string (1.5915ms)\n✔ successful payment keeps the existing completion message (0.271ms)\n✔ non-success payment uppercases its message (0.2063ms)\n✔ non-success payment with missing message returns an empty string (2.5616ms)\n✔ non-success payment with null message returns an empty string (0.2261ms)\n✔ non-success payment with undefined message returns an empty string (0.1217ms)\nℹ tests 6\nℹ suites 0\nℹ pass 6\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 167.759\n",
+    "stderr": "",
+    "error": null
+  }
+}
+Full investigation finished { status: 'succeeded' }
+[2026-12-22T12:30:58.477Z] Cycle 10: exit=0, qualityPassed=true, signal=null
+[2026-12-22T12:35:58.490Z] Cycle 11: starting FlakeTrace investigation
+Starting a new FlakeTrace investigation...
+Omega event: workflow.started {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: undefined,
+  nodeId: undefined
+}
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: 0,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: 0,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 0
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: 1,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Scout completed { investigations: 2 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: 1,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 1
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: 2,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Attempt 1: failed (exit: 1)
+Attempt 2: passed (exit: 0)
+Attempt 3: failed (exit: 1)
+Attempt 4: passed (exit: 0)
+Attempt 5: failed (exit: 1)
+Reproduction completed { attempts: 5, failures: 3, classification: 'potentially_flaky' }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: 2,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 2
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: 3,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Root-cause analysis completed { findings: 1 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: 3,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 3
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: 4,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Tirion repair skipped {
+  status: 'skipped',
+  reason: 'No actionable application-code hypothesis was found.'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: 4,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 4
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: 5,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Quality verification completed { status: 'passed', exitCode: 0 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: 5,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 5
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: 6,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 6
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: finished Superstep: 6
+Omega event: workflow.finished {
+  workflowRunId: 'workflow_run_8ffa8108-8e82-43e4-9129-8defab5ede83',
+  superstep: undefined,
+  nodeId: undefined
+}
+
+Workflow status: succeeded
+Morning report: {
+  "generatedAt": "2026-12-22T12:36:05.179Z",
+  "scout": {
+    "project": "sample-project",
+    "totalTests": 4,
+    "investigations": [
+      {
+        "testName": "PaymentServiceTest.shouldProcessPayment",
+        "totalAttempts": 2,
+        "failures": 1,
+        "passes": 1,
+        "classification": "potentially_flaky",
+        "errors": [
+          "Connection timeout while connecting to payment gateway"
+        ]
+      },
+      {
+        "testName": "OrderServiceTest.shouldCreateOrder",
+        "totalAttempts": 1,
+        "failures": 1,
+        "passes": 0,
+        "classification": "consistently_failing",
+        "errors": [
+          "NullPointerException at OrderService.java:42"
+        ]
+      }
+    ]
+  },
+  "reproduction": {
+    "totalAttempts": 5,
+    "passes": 2,
+    "failures": 3,
+    "failureRate": 0.6,
+    "classification": "potentially_flaky",
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 1\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 2,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 2\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 3,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 3\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 4,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 4\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 5,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 5\n",
+        "stderr": "Simulated connection timeout\n"
+      }
+    ]
+  },
+  "rootCause": {
+    "totalAttempts": 5,
+    "failureRate": 0.6,
+    "findings": [
+      {
+        "errorSignature": "Simulated connection timeout",
+        "occurrences": 3,
+        "failedAttempts": [
+          1,
+          3,
+          5
+        ],
+        "hypothesis": "Possible network or external service instability",
+        "recommendation": "Check service availability, network latency and timeout configuration."
+      }
+    ]
+  },
+  "repair": {
+    "status": "skipped",
+    "reason": "No actionable application-code hypothesis was found."
+  },
+  "quality": {
+    "status": "passed",
+    "exitCode": 0,
+    "stdout": "\n> flaketrace@1.0.0 test\n> node --test ./tests/payment-service.test.mjs\n\n✔ missing payment returns an empty string (1.6244ms)\n✔ successful payment keeps the existing completion message (0.2712ms)\n✔ non-success payment uppercases its message (0.4794ms)\n✔ non-success payment with missing message returns an empty string (1.5047ms)\n✔ non-success payment with null message returns an empty string (0.3193ms)\n✔ non-success payment with undefined message returns an empty string (0.3267ms)\nℹ tests 6\nℹ suites 0\nℹ pass 6\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 172.9403\n",
+    "stderr": "",
+    "error": null
+  }
+}
+Full investigation finished { status: 'succeeded' }
+[2026-12-22T12:36:05.314Z] Cycle 11: exit=0, qualityPassed=true, signal=null
+[2026-12-22T12:41:05.329Z] Cycle 12: starting FlakeTrace investigation
+Starting a new FlakeTrace investigation...
+Omega event: workflow.started {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: undefined,
+  nodeId: undefined
+}
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: 0,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: 0,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 0
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: 1,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Scout completed { investigations: 2 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: 1,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 1
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: 2,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Attempt 1: failed (exit: 1)
+Attempt 2: passed (exit: 0)
+Attempt 3: failed (exit: 1)
+Attempt 4: passed (exit: 0)
+Attempt 5: failed (exit: 1)
+Reproduction completed { attempts: 5, failures: 3, classification: 'potentially_flaky' }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: 2,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 2
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: 3,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Root-cause analysis completed { findings: 1 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: 3,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 3
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: 4,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Tirion repair skipped {
+  status: 'skipped',
+  reason: 'No actionable application-code hypothesis was found.'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: 4,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 4
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: 5,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Quality verification completed { status: 'passed', exitCode: 0 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: 5,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 5
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: 6,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 6
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: finished Superstep: 6
+Omega event: workflow.finished {
+  workflowRunId: 'workflow_run_2e7d7911-cf58-44cf-90e6-c930231f217f',
+  superstep: undefined,
+  nodeId: undefined
+}
+
+Workflow status: succeeded
+Morning report: {
+  "generatedAt": "2026-12-22T12:41:11.483Z",
+  "scout": {
+    "project": "sample-project",
+    "totalTests": 4,
+    "investigations": [
+      {
+        "testName": "PaymentServiceTest.shouldProcessPayment",
+        "totalAttempts": 2,
+        "failures": 1,
+        "passes": 1,
+        "classification": "potentially_flaky",
+        "errors": [
+          "Connection timeout while connecting to payment gateway"
+        ]
+      },
+      {
+        "testName": "OrderServiceTest.shouldCreateOrder",
+        "totalAttempts": 1,
+        "failures": 1,
+        "passes": 0,
+        "classification": "consistently_failing",
+        "errors": [
+          "NullPointerException at OrderService.java:42"
+        ]
+      }
+    ]
+  },
+  "reproduction": {
+    "totalAttempts": 5,
+    "passes": 2,
+    "failures": 3,
+    "failureRate": 0.6,
+    "classification": "potentially_flaky",
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 1\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 2,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 2\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 3,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 3\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 4,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 4\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 5,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 5\n",
+        "stderr": "Simulated connection timeout\n"
+      }
+    ]
+  },
+  "rootCause": {
+    "totalAttempts": 5,
+    "failureRate": 0.6,
+    "findings": [
+      {
+        "errorSignature": "Simulated connection timeout",
+        "occurrences": 3,
+        "failedAttempts": [
+          1,
+          3,
+          5
+        ],
+        "hypothesis": "Possible network or external service instability",
+        "recommendation": "Check service availability, network latency and timeout configuration."
+      }
+    ]
+  },
+  "repair": {
+    "status": "skipped",
+    "reason": "No actionable application-code hypothesis was found."
+  },
+  "quality": {
+    "status": "passed",
+    "exitCode": 0,
+    "stdout": "\n> flaketrace@1.0.0 test\n> node --test ./tests/payment-service.test.mjs\n\n✔ missing payment returns an empty string (1.4743ms)\n✔ successful payment keeps the existing completion message (0.2299ms)\n✔ non-success payment uppercases its message (0.1913ms)\n✔ non-success payment with missing message returns an empty string (1.5887ms)\n✔ non-success payment with null message returns an empty string (0.3006ms)\n✔ non-success payment with undefined message returns an empty string (0.258ms)\nℹ tests 6\nℹ suites 0\nℹ pass 6\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 156.9749\n",
+    "stderr": "",
+    "error": null
+  }
+}
+Full investigation finished { status: 'succeeded' }
+[2026-12-22T12:41:11.604Z] Cycle 12: exit=0, qualityPassed=true, signal=null
+[2026-12-22T12:46:11.616Z] Cycle 13: starting FlakeTrace investigation
+Starting a new FlakeTrace investigation...
+Omega event: workflow.started {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: undefined,
+  nodeId: undefined
+}
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: 0,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: 0,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 0
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: 1,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Scout completed { investigations: 2 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: 1,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 1
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: 2,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Attempt 1: failed (exit: 1)
+Attempt 2: passed (exit: 0)
+Attempt 3: failed (exit: 1)
+Attempt 4: passed (exit: 0)
+Attempt 5: failed (exit: 1)
+Reproduction completed { attempts: 5, failures: 3, classification: 'potentially_flaky' }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: 2,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 2
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: 3,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Root-cause analysis completed { findings: 1 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: 3,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 3
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: 4,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Tirion repair skipped {
+  status: 'skipped',
+  reason: 'No actionable application-code hypothesis was found.'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: 4,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 4
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: 5,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Quality verification completed { status: 'passed', exitCode: 0 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: 5,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 5
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: 6,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 6
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: finished Superstep: 6
+Omega event: workflow.finished {
+  workflowRunId: 'workflow_run_4eb83407-52c6-4f4d-b7a0-08611ca8840a',
+  superstep: undefined,
+  nodeId: undefined
+}
+
+Workflow status: succeeded
+Morning report: {
+  "generatedAt": "2026-12-22T12:46:19.444Z",
+  "scout": {
+    "project": "sample-project",
+    "totalTests": 4,
+    "investigations": [
+      {
+        "testName": "PaymentServiceTest.shouldProcessPayment",
+        "totalAttempts": 2,
+        "failures": 1,
+        "passes": 1,
+        "classification": "potentially_flaky",
+        "errors": [
+          "Connection timeout while connecting to payment gateway"
+        ]
+      },
+      {
+        "testName": "OrderServiceTest.shouldCreateOrder",
+        "totalAttempts": 1,
+        "failures": 1,
+        "passes": 0,
+        "classification": "consistently_failing",
+        "errors": [
+          "NullPointerException at OrderService.java:42"
+        ]
+      }
+    ]
+  },
+  "reproduction": {
+    "totalAttempts": 5,
+    "passes": 2,
+    "failures": 3,
+    "failureRate": 0.6,
+    "classification": "potentially_flaky",
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 1\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 2,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 2\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 3,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 3\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 4,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 4\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 5,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 5\n",
+        "stderr": "Simulated connection timeout\n"
+      }
+    ]
+  },
+  "rootCause": {
+    "totalAttempts": 5,
+    "failureRate": 0.6,
+    "findings": [
+      {
+        "errorSignature": "Simulated connection timeout",
+        "occurrences": 3,
+        "failedAttempts": [
+          1,
+          3,
+          5
+        ],
+        "hypothesis": "Possible network or external service instability",
+        "recommendation": "Check service availability, network latency and timeout configuration."
+      }
+    ]
+  },
+  "repair": {
+    "status": "skipped",
+    "reason": "No actionable application-code hypothesis was found."
+  },
+  "quality": {
+    "status": "passed",
+    "exitCode": 0,
+    "stdout": "\n> flaketrace@1.0.0 test\n> node --test ./tests/payment-service.test.mjs\n\n✔ missing payment returns an empty string (1.5294ms)\n✔ successful payment keeps the existing completion message (0.2817ms)\n✔ non-success payment uppercases its message (0.2006ms)\n✔ non-success payment with missing message returns an empty string (1.682ms)\n✔ non-success payment with null message returns an empty string (0.3234ms)\n✔ non-success payment with undefined message returns an empty string (0.2798ms)\nℹ tests 6\nℹ suites 0\nℹ pass 6\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 175.8318\n",
+    "stderr": "",
+    "error": null
+  }
+}
+Full investigation finished { status: 'succeeded' }
+[2026-12-22T12:46:19.580Z] Cycle 13: exit=0, qualityPassed=true, signal=null
+[2026-12-22T12:51:19.595Z] Cycle 14: starting FlakeTrace investigation
+Starting a new FlakeTrace investigation...
+Omega event: workflow.started {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: undefined,
+  nodeId: undefined
+}
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: 0,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: 0,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 0
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: 1,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Scout completed { investigations: 2 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: 1,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 1
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: 2,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Attempt 1: failed (exit: 1)
+Attempt 2: passed (exit: 0)
+Attempt 3: failed (exit: 1)
+Attempt 4: passed (exit: 0)
+Attempt 5: failed (exit: 1)
+Reproduction completed { attempts: 5, failures: 3, classification: 'potentially_flaky' }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: 2,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 2
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: 3,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Root-cause analysis completed { findings: 1 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: 3,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 3
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: 4,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Tirion repair skipped {
+  status: 'skipped',
+  reason: 'No actionable application-code hypothesis was found.'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: 4,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 4
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: 5,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Quality verification completed { status: 'passed', exitCode: 0 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: 5,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 5
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: 6,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 6
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: finished Superstep: 6
+Omega event: workflow.finished {
+  workflowRunId: 'workflow_run_05411b88-9e57-4334-81f8-c19adad348d5',
+  superstep: undefined,
+  nodeId: undefined
+}
+
+Workflow status: succeeded
+Morning report: {
+  "generatedAt": "2026-12-22T12:51:26.127Z",
+  "scout": {
+    "project": "sample-project",
+    "totalTests": 4,
+    "investigations": [
+      {
+        "testName": "PaymentServiceTest.shouldProcessPayment",
+        "totalAttempts": 2,
+        "failures": 1,
+        "passes": 1,
+        "classification": "potentially_flaky",
+        "errors": [
+          "Connection timeout while connecting to payment gateway"
+        ]
+      },
+      {
+        "testName": "OrderServiceTest.shouldCreateOrder",
+        "totalAttempts": 1,
+        "failures": 1,
+        "passes": 0,
+        "classification": "consistently_failing",
+        "errors": [
+          "NullPointerException at OrderService.java:42"
+        ]
+      }
+    ]
+  },
+  "reproduction": {
+    "totalAttempts": 5,
+    "passes": 2,
+    "failures": 3,
+    "failureRate": 0.6,
+    "classification": "potentially_flaky",
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 1\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 2,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 2\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 3,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 3\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 4,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 4\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 5,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 5\n",
+        "stderr": "Simulated connection timeout\n"
+      }
+    ]
+  },
+  "rootCause": {
+    "totalAttempts": 5,
+    "failureRate": 0.6,
+    "findings": [
+      {
+        "errorSignature": "Simulated connection timeout",
+        "occurrences": 3,
+        "failedAttempts": [
+          1,
+          3,
+          5
+        ],
+        "hypothesis": "Possible network or external service instability",
+        "recommendation": "Check service availability, network latency and timeout configuration."
+      }
+    ]
+  },
+  "repair": {
+    "status": "skipped",
+    "reason": "No actionable application-code hypothesis was found."
+  },
+  "quality": {
+    "status": "passed",
+    "exitCode": 0,
+    "stdout": "\n> flaketrace@1.0.0 test\n> node --test ./tests/payment-service.test.mjs\n\n✔ missing payment returns an empty string (1.5798ms)\n✔ successful payment keeps the existing completion message (0.2697ms)\n✔ non-success payment uppercases its message (0.1923ms)\n✔ non-success payment with missing message returns an empty string (1.6198ms)\n✔ non-success payment with null message returns an empty string (0.3229ms)\n✔ non-success payment with undefined message returns an empty string (0.2237ms)\nℹ tests 6\nℹ suites 0\nℹ pass 6\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 165.4225\n",
+    "stderr": "",
+    "error": null
+  }
+}
+Full investigation finished { status: 'succeeded' }
+[2026-12-22T12:51:26.260Z] Cycle 14: exit=0, qualityPassed=true, signal=null
+[2026-12-22T12:56:26.271Z] Cycle 15: starting FlakeTrace investigation
+Starting a new FlakeTrace investigation...
+Omega event: workflow.started {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: undefined,
+  nodeId: undefined
+}
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: 0,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: 0,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 0
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: 1,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Scout completed { investigations: 2 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: 1,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 1
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: 2,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Attempt 1: failed (exit: 1)
+Attempt 2: passed (exit: 0)
+Attempt 3: failed (exit: 1)
+Attempt 4: passed (exit: 0)
+Attempt 5: failed (exit: 1)
+Reproduction completed { attempts: 5, failures: 3, classification: 'potentially_flaky' }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: 2,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 2
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: 3,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Root-cause analysis completed { findings: 1 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: 3,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 3
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: 4,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Tirion repair skipped {
+  status: 'skipped',
+  reason: 'No actionable application-code hypothesis was found.'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: 4,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 4
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: 5,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Quality verification completed { status: 'passed', exitCode: 0 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: 5,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 5
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: 6,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 6
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: finished Superstep: 6
+Omega event: workflow.finished {
+  workflowRunId: 'workflow_run_9c73e261-695b-4364-a140-bde79161a9c4',
+  superstep: undefined,
+  nodeId: undefined
+}
+
+Workflow status: succeeded
+Morning report: {
+  "generatedAt": "2026-12-22T12:56:32.574Z",
+  "scout": {
+    "project": "sample-project",
+    "totalTests": 4,
+    "investigations": [
+      {
+        "testName": "PaymentServiceTest.shouldProcessPayment",
+        "totalAttempts": 2,
+        "failures": 1,
+        "passes": 1,
+        "classification": "potentially_flaky",
+        "errors": [
+          "Connection timeout while connecting to payment gateway"
+        ]
+      },
+      {
+        "testName": "OrderServiceTest.shouldCreateOrder",
+        "totalAttempts": 1,
+        "failures": 1,
+        "passes": 0,
+        "classification": "consistently_failing",
+        "errors": [
+          "NullPointerException at OrderService.java:42"
+        ]
+      }
+    ]
+  },
+  "reproduction": {
+    "totalAttempts": 5,
+    "passes": 2,
+    "failures": 3,
+    "failureRate": 0.6,
+    "classification": "potentially_flaky",
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 1\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 2,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 2\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 3,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 3\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 4,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 4\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 5,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 5\n",
+        "stderr": "Simulated connection timeout\n"
+      }
+    ]
+  },
+  "rootCause": {
+    "totalAttempts": 5,
+    "failureRate": 0.6,
+    "findings": [
+      {
+        "errorSignature": "Simulated connection timeout",
+        "occurrences": 3,
+        "failedAttempts": [
+          1,
+          3,
+          5
+        ],
+        "hypothesis": "Possible network or external service instability",
+        "recommendation": "Check service availability, network latency and timeout configuration."
+      }
+    ]
+  },
+  "repair": {
+    "status": "skipped",
+    "reason": "No actionable application-code hypothesis was found."
+  },
+  "quality": {
+    "status": "passed",
+    "exitCode": 0,
+    "stdout": "\n> flaketrace@1.0.0 test\n> node --test ./tests/payment-service.test.mjs\n\n✔ missing payment returns an empty string (1.5191ms)\n✔ successful payment keeps the existing completion message (0.2341ms)\n✔ non-success payment uppercases its message (0.1946ms)\n✔ non-success payment with missing message returns an empty string (1.7167ms)\n✔ non-success payment with null message returns an empty string (0.2972ms)\n✔ non-success payment with undefined message returns an empty string (0.3221ms)\nℹ tests 6\nℹ suites 0\nℹ pass 6\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 164.2938\n",
+    "stderr": "",
+    "error": null
+  }
+}
+Full investigation finished { status: 'succeeded' }
+[2026-12-22T12:56:32.728Z] Cycle 15: exit=0, qualityPassed=true, signal=null
+[2026-12-22T13:01:32.736Z] Cycle 16: starting FlakeTrace investigation
+Starting a new FlakeTrace investigation...
+Omega event: workflow.started {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: undefined,
+  nodeId: undefined
+}
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: 0,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: 0,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 0
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: 1,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Scout completed { investigations: 2 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: 1,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 1
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: 2,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Attempt 1: failed (exit: 1)
+Attempt 2: passed (exit: 0)
+Attempt 3: failed (exit: 1)
+Attempt 4: passed (exit: 0)
+Attempt 5: failed (exit: 1)
+Reproduction completed { attempts: 5, failures: 3, classification: 'potentially_flaky' }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: 2,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 2
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: 3,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Root-cause analysis completed { findings: 1 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: 3,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 3
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: 4,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Tirion repair skipped {
+  status: 'skipped',
+  reason: 'No actionable application-code hypothesis was found.'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: 4,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 4
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: 5,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Quality verification completed { status: 'passed', exitCode: 0 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: 5,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 5
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: 6,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 6
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: finished Superstep: 6
+Omega event: workflow.finished {
+  workflowRunId: 'workflow_run_5e6b730d-d800-409d-ad57-f14dec428110',
+  superstep: undefined,
+  nodeId: undefined
+}
+
+Workflow status: succeeded
+Morning report: {
+  "generatedAt": "2026-12-22T13:01:39.288Z",
+  "scout": {
+    "project": "sample-project",
+    "totalTests": 4,
+    "investigations": [
+      {
+        "testName": "PaymentServiceTest.shouldProcessPayment",
+        "totalAttempts": 2,
+        "failures": 1,
+        "passes": 1,
+        "classification": "potentially_flaky",
+        "errors": [
+          "Connection timeout while connecting to payment gateway"
+        ]
+      },
+      {
+        "testName": "OrderServiceTest.shouldCreateOrder",
+        "totalAttempts": 1,
+        "failures": 1,
+        "passes": 0,
+        "classification": "consistently_failing",
+        "errors": [
+          "NullPointerException at OrderService.java:42"
+        ]
+      }
+    ]
+  },
+  "reproduction": {
+    "totalAttempts": 5,
+    "passes": 2,
+    "failures": 3,
+    "failureRate": 0.6,
+    "classification": "potentially_flaky",
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 1\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 2,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 2\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 3,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 3\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 4,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 4\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 5,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 5\n",
+        "stderr": "Simulated connection timeout\n"
+      }
+    ]
+  },
+  "rootCause": {
+    "totalAttempts": 5,
+    "failureRate": 0.6,
+    "findings": [
+      {
+        "errorSignature": "Simulated connection timeout",
+        "occurrences": 3,
+        "failedAttempts": [
+          1,
+          3,
+          5
+        ],
+        "hypothesis": "Possible network or external service instability",
+        "recommendation": "Check service availability, network latency and timeout configuration."
+      }
+    ]
+  },
+  "repair": {
+    "status": "skipped",
+    "reason": "No actionable application-code hypothesis was found."
+  },
+  "quality": {
+    "status": "passed",
+    "exitCode": 0,
+    "stdout": "\n> flaketrace@1.0.0 test\n> node --test ./tests/payment-service.test.mjs\n\n✔ missing payment returns an empty string (1.4542ms)\n✔ successful payment keeps the existing completion message (0.2333ms)\n✔ non-success payment uppercases its message (0.1993ms)\n✔ non-success payment with missing message returns an empty string (1.6376ms)\n✔ non-success payment with null message returns an empty string (0.3028ms)\n✔ non-success payment with undefined message returns an empty string (0.263ms)\nℹ tests 6\nℹ suites 0\nℹ pass 6\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 166.6355\n",
+    "stderr": "",
+    "error": null
+  }
+}
+Full investigation finished { status: 'succeeded' }
+[2026-12-22T13:01:39.406Z] Cycle 16: exit=0, qualityPassed=true, signal=null
+[2026-12-22T13:06:39.421Z] Cycle 17: starting FlakeTrace investigation
+Starting a new FlakeTrace investigation...
+Omega event: workflow.started {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: undefined,
+  nodeId: undefined
+}
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: 0,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: 0,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 0
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: 1,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Scout completed { investigations: 2 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: 1,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 1
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: 2,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Attempt 1: failed (exit: 1)
+Attempt 2: passed (exit: 0)
+Attempt 3: failed (exit: 1)
+Attempt 4: passed (exit: 0)
+Attempt 5: failed (exit: 1)
+Reproduction completed { attempts: 5, failures: 3, classification: 'potentially_flaky' }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: 2,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 2
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: 3,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Root-cause analysis completed { findings: 1 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: 3,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 3
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: 4,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Tirion repair skipped {
+  status: 'skipped',
+  reason: 'No actionable application-code hypothesis was found.'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: 4,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 4
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: 5,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Quality verification completed { status: 'passed', exitCode: 0 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: 5,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 5
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: 6,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 6
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: finished Superstep: 6
+Omega event: workflow.finished {
+  workflowRunId: 'workflow_run_bc046a59-2f81-4444-8287-3a941c52ab68',
+  superstep: undefined,
+  nodeId: undefined
+}
+
+Workflow status: succeeded
+Morning report: {
+  "generatedAt": "2026-12-22T13:06:45.647Z",
+  "scout": {
+    "project": "sample-project",
+    "totalTests": 4,
+    "investigations": [
+      {
+        "testName": "PaymentServiceTest.shouldProcessPayment",
+        "totalAttempts": 2,
+        "failures": 1,
+        "passes": 1,
+        "classification": "potentially_flaky",
+        "errors": [
+          "Connection timeout while connecting to payment gateway"
+        ]
+      },
+      {
+        "testName": "OrderServiceTest.shouldCreateOrder",
+        "totalAttempts": 1,
+        "failures": 1,
+        "passes": 0,
+        "classification": "consistently_failing",
+        "errors": [
+          "NullPointerException at OrderService.java:42"
+        ]
+      }
+    ]
+  },
+  "reproduction": {
+    "totalAttempts": 5,
+    "passes": 2,
+    "failures": 3,
+    "failureRate": 0.6,
+    "classification": "potentially_flaky",
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 1\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 2,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 2\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 3,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 3\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 4,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 4\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 5,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 5\n",
+        "stderr": "Simulated connection timeout\n"
+      }
+    ]
+  },
+  "rootCause": {
+    "totalAttempts": 5,
+    "failureRate": 0.6,
+    "findings": [
+      {
+        "errorSignature": "Simulated connection timeout",
+        "occurrences": 3,
+        "failedAttempts": [
+          1,
+          3,
+          5
+        ],
+        "hypothesis": "Possible network or external service instability",
+        "recommendation": "Check service availability, network latency and timeout configuration."
+      }
+    ]
+  },
+  "repair": {
+    "status": "skipped",
+    "reason": "No actionable application-code hypothesis was found."
+  },
+  "quality": {
+    "status": "passed",
+    "exitCode": 0,
+    "stdout": "\n> flaketrace@1.0.0 test\n> node --test ./tests/payment-service.test.mjs\n\n✔ missing payment returns an empty string (1.4328ms)\n✔ successful payment keeps the existing completion message (0.2905ms)\n✔ non-success payment uppercases its message (0.2125ms)\n✔ non-success payment with missing message returns an empty string (1.5561ms)\n✔ non-success payment with null message returns an empty string (0.2915ms)\n✔ non-success payment with undefined message returns an empty string (0.2578ms)\nℹ tests 6\nℹ suites 0\nℹ pass 6\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 159.4992\n",
+    "stderr": "",
+    "error": null
+  }
+}
+Full investigation finished { status: 'succeeded' }
+[2026-12-22T13:06:45.771Z] Cycle 17: exit=0, qualityPassed=true, signal=null
+[2026-12-22T14:34:30.519Z] Cycle 18: starting FlakeTrace investigation
+Starting a new FlakeTrace investigation...
+Omega event: workflow.started {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: undefined,
+  nodeId: undefined
+}
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: 0,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: 0,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 0
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: 1,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Scout completed { investigations: 2 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: 1,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 1
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: 2,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Attempt 1: failed (exit: 1)
+Attempt 2: passed (exit: 0)
+Attempt 3: failed (exit: 1)
+Attempt 4: passed (exit: 0)
+Attempt 5: failed (exit: 1)
+Reproduction completed { attempts: 5, failures: 3, classification: 'potentially_flaky' }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: 2,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 2
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: 3,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Root-cause analysis completed { findings: 1 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: 3,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 3
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: 4,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Tirion repair skipped {
+  status: 'skipped',
+  reason: 'No actionable application-code hypothesis was found.'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: 4,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 4
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: 5,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Quality verification completed { status: 'passed', exitCode: 0 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: 5,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 5
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: 6,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 6
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: finished Superstep: 6
+Omega event: workflow.finished {
+  workflowRunId: 'workflow_run_a766dec9-2610-418c-82ea-202dc2dea7e5',
+  superstep: undefined,
+  nodeId: undefined
+}
+
+Workflow status: succeeded
+Morning report: {
+  "generatedAt": "2026-12-22T14:34:40.808Z",
+  "scout": {
+    "project": "sample-project",
+    "totalTests": 4,
+    "investigations": [
+      {
+        "testName": "PaymentServiceTest.shouldProcessPayment",
+        "totalAttempts": 2,
+        "failures": 1,
+        "passes": 1,
+        "classification": "potentially_flaky",
+        "errors": [
+          "Connection timeout while connecting to payment gateway"
+        ]
+      },
+      {
+        "testName": "OrderServiceTest.shouldCreateOrder",
+        "totalAttempts": 1,
+        "failures": 1,
+        "passes": 0,
+        "classification": "consistently_failing",
+        "errors": [
+          "NullPointerException at OrderService.java:42"
+        ]
+      }
+    ]
+  },
+  "reproduction": {
+    "totalAttempts": 5,
+    "passes": 2,
+    "failures": 3,
+    "failureRate": 0.6,
+    "classification": "potentially_flaky",
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 1\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 2,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 2\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 3,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 3\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 4,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 4\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 5,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 5\n",
+        "stderr": "Simulated connection timeout\n"
+      }
+    ]
+  },
+  "rootCause": {
+    "totalAttempts": 5,
+    "failureRate": 0.6,
+    "findings": [
+      {
+        "errorSignature": "Simulated connection timeout",
+        "occurrences": 3,
+        "failedAttempts": [
+          1,
+          3,
+          5
+        ],
+        "hypothesis": "Possible network or external service instability",
+        "recommendation": "Check service availability, network latency and timeout configuration."
+      }
+    ]
+  },
+  "repair": {
+    "status": "skipped",
+    "reason": "No actionable application-code hypothesis was found."
+  },
+  "quality": {
+    "status": "passed",
+    "exitCode": 0,
+    "stdout": "\n> flaketrace@1.0.0 test\n> node --test ./tests/payment-service.test.mjs\n\n✔ missing payment returns an empty string (1.522ms)\n✔ successful payment keeps the existing completion message (0.2359ms)\n✔ non-success payment uppercases its message (0.197ms)\n✔ non-success payment with missing message returns an empty string (1.5443ms)\n✔ non-success payment with null message returns an empty string (0.2926ms)\n✔ non-success payment with undefined message returns an empty string (0.2627ms)\nℹ tests 6\nℹ suites 0\nℹ pass 6\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 163.4345\n",
+    "stderr": "",
+    "error": null
+  }
+}
+Full investigation finished { status: 'succeeded' }
+[2026-12-22T14:34:40.959Z] Cycle 18: exit=0, qualityPassed=true, signal=null
+[2026-12-22T14:39:40.969Z] Cycle 19: starting FlakeTrace investigation
+Starting a new FlakeTrace investigation...
+Omega event: workflow.started {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: undefined,
+  nodeId: undefined
+}
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: 0,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: 0,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 0
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: 1,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Scout completed { investigations: 2 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: 1,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 1
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: 2,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Attempt 1: failed (exit: 1)
+Attempt 2: passed (exit: 0)
+Attempt 3: failed (exit: 1)
+Attempt 4: passed (exit: 0)
+Attempt 5: failed (exit: 1)
+Reproduction completed { attempts: 5, failures: 3, classification: 'potentially_flaky' }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: 2,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 2
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: 3,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Root-cause analysis completed { findings: 1 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: 3,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 3
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: 4,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Tirion repair skipped {
+  status: 'skipped',
+  reason: 'No actionable application-code hypothesis was found.'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: 4,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 4
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: 5,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Quality verification completed { status: 'passed', exitCode: 0 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: 5,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 5
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: 6,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 6
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: finished Superstep: 6
+Omega event: workflow.finished {
+  workflowRunId: 'workflow_run_2ef89e05-ec1d-42f2-9733-aa0b6b42319c',
+  superstep: undefined,
+  nodeId: undefined
+}
+
+Workflow status: succeeded
+Morning report: {
+  "generatedAt": "2026-12-22T14:39:47.100Z",
+  "scout": {
+    "project": "sample-project",
+    "totalTests": 4,
+    "investigations": [
+      {
+        "testName": "PaymentServiceTest.shouldProcessPayment",
+        "totalAttempts": 2,
+        "failures": 1,
+        "passes": 1,
+        "classification": "potentially_flaky",
+        "errors": [
+          "Connection timeout while connecting to payment gateway"
+        ]
+      },
+      {
+        "testName": "OrderServiceTest.shouldCreateOrder",
+        "totalAttempts": 1,
+        "failures": 1,
+        "passes": 0,
+        "classification": "consistently_failing",
+        "errors": [
+          "NullPointerException at OrderService.java:42"
+        ]
+      }
+    ]
+  },
+  "reproduction": {
+    "totalAttempts": 5,
+    "passes": 2,
+    "failures": 3,
+    "failureRate": 0.6,
+    "classification": "potentially_flaky",
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 1\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 2,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 2\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 3,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 3\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 4,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 4\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 5,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 5\n",
+        "stderr": "Simulated connection timeout\n"
+      }
+    ]
+  },
+  "rootCause": {
+    "totalAttempts": 5,
+    "failureRate": 0.6,
+    "findings": [
+      {
+        "errorSignature": "Simulated connection timeout",
+        "occurrences": 3,
+        "failedAttempts": [
+          1,
+          3,
+          5
+        ],
+        "hypothesis": "Possible network or external service instability",
+        "recommendation": "Check service availability, network latency and timeout configuration."
+      }
+    ]
+  },
+  "repair": {
+    "status": "skipped",
+    "reason": "No actionable application-code hypothesis was found."
+  },
+  "quality": {
+    "status": "passed",
+    "exitCode": 0,
+    "stdout": "\n> flaketrace@1.0.0 test\n> node --test ./tests/payment-service.test.mjs\n\n✔ missing payment returns an empty string (1.6736ms)\n✔ successful payment keeps the existing completion message (0.2363ms)\n✔ non-success payment uppercases its message (0.2022ms)\n✔ non-success payment with missing message returns an empty string (1.6005ms)\n✔ non-success payment with null message returns an empty string (0.3009ms)\n✔ non-success payment with undefined message returns an empty string (0.2909ms)\nℹ tests 6\nℹ suites 0\nℹ pass 6\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 161.2222\n",
+    "stderr": "",
+    "error": null
+  }
+}
+Full investigation finished { status: 'succeeded' }
+[2026-12-22T14:39:47.234Z] Cycle 19: exit=0, qualityPassed=true, signal=null
+[2026-12-22T15:13:30.225Z] Cycle 20: starting FlakeTrace investigation
+Starting a new FlakeTrace investigation...
+Omega event: workflow.started {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: undefined,
+  nodeId: undefined
+}
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: 0,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: 0,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 0
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: 1,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Scout completed { investigations: 2 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: 1,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 1
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: 2,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Attempt 1: failed (exit: 1)
+Attempt 2: passed (exit: 0)
+Attempt 3: failed (exit: 1)
+Attempt 4: passed (exit: 0)
+Attempt 5: failed (exit: 1)
+Reproduction completed { attempts: 5, failures: 3, classification: 'potentially_flaky' }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: 2,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 2
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: 3,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Root-cause analysis completed { findings: 1 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: 3,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 3
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: 4,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Tirion repair skipped {
+  status: 'skipped',
+  reason: 'No actionable application-code hypothesis was found.'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: 4,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 4
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: 5,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Quality verification completed { status: 'passed', exitCode: 0 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: 5,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 5
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: 6,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 6
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: finished Superstep: 6
+Omega event: workflow.finished {
+  workflowRunId: 'workflow_run_b3b42125-6d77-4481-a4f2-6dddf7790a7a',
+  superstep: undefined,
+  nodeId: undefined
+}
+
+Workflow status: succeeded
+Morning report: {
+  "generatedAt": "2026-12-22T15:13:37.474Z",
+  "scout": {
+    "project": "sample-project",
+    "totalTests": 4,
+    "investigations": [
+      {
+        "testName": "PaymentServiceTest.shouldProcessPayment",
+        "totalAttempts": 2,
+        "failures": 1,
+        "passes": 1,
+        "classification": "potentially_flaky",
+        "errors": [
+          "Connection timeout while connecting to payment gateway"
+        ]
+      },
+      {
+        "testName": "OrderServiceTest.shouldCreateOrder",
+        "totalAttempts": 1,
+        "failures": 1,
+        "passes": 0,
+        "classification": "consistently_failing",
+        "errors": [
+          "NullPointerException at OrderService.java:42"
+        ]
+      }
+    ]
+  },
+  "reproduction": {
+    "totalAttempts": 5,
+    "passes": 2,
+    "failures": 3,
+    "failureRate": 0.6,
+    "classification": "potentially_flaky",
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 1\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 2,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 2\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 3,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 3\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 4,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 4\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 5,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 5\n",
+        "stderr": "Simulated connection timeout\n"
+      }
+    ]
+  },
+  "rootCause": {
+    "totalAttempts": 5,
+    "failureRate": 0.6,
+    "findings": [
+      {
+        "errorSignature": "Simulated connection timeout",
+        "occurrences": 3,
+        "failedAttempts": [
+          1,
+          3,
+          5
+        ],
+        "hypothesis": "Possible network or external service instability",
+        "recommendation": "Check service availability, network latency and timeout configuration."
+      }
+    ]
+  },
+  "repair": {
+    "status": "skipped",
+    "reason": "No actionable application-code hypothesis was found."
+  },
+  "quality": {
+    "status": "passed",
+    "exitCode": 0,
+    "stdout": "\n> flaketrace@1.0.0 test\n> node --test ./tests/payment-service.test.mjs\n\n✔ missing payment returns an empty string (1.4997ms)\n✔ successful payment keeps the existing completion message (0.2372ms)\n✔ non-success payment uppercases its message (0.1943ms)\n✔ non-success payment with missing message returns an empty string (1.6999ms)\n✔ non-success payment with null message returns an empty string (0.2998ms)\n✔ non-success payment with undefined message returns an empty string (0.2643ms)\nℹ tests 6\nℹ suites 0\nℹ pass 6\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 167.5801\n",
+    "stderr": "",
+    "error": null
+  }
+}
+Full investigation finished { status: 'succeeded' }
+[2026-12-22T15:13:37.600Z] Cycle 20: exit=0, qualityPassed=true, signal=null
+[2026-12-22T15:18:37.605Z] Cycle 21: starting FlakeTrace investigation
+Starting a new FlakeTrace investigation...
+Omega event: workflow.started {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: undefined,
+  nodeId: undefined
+}
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: 0,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: 0,
+  nodeId: 'input'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: 0,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 0
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: 1,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Scout completed { investigations: 2 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: 1,
+  nodeId: 'scout'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: 1,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 1
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: 2,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Attempt 1: failed (exit: 1)
+Attempt 2: passed (exit: 0)
+Attempt 3: failed (exit: 1)
+Attempt 4: passed (exit: 0)
+Attempt 5: failed (exit: 1)
+Reproduction completed { attempts: 5, failures: 3, classification: 'potentially_flaky' }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: 2,
+  nodeId: 'reproduction'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: 2,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 2
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: 3,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Root-cause analysis completed { findings: 1 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: 3,
+  nodeId: 'root_cause'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: 3,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 3
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: 4,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Tirion repair skipped {
+  status: 'skipped',
+  reason: 'No actionable application-code hypothesis was found.'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: 4,
+  nodeId: 'repair'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: 4,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 4
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: 5,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Quality verification completed { status: 'passed', exitCode: 0 }
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: 5,
+  nodeId: 'quality'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: 5,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 5
+Omega event: workflow.superstep.started {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: 6,
+  nodeId: undefined
+}
+Omega event: workflow.step.started {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.step.finished {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: 6,
+  nodeId: 'final'
+}
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: after_superstep Superstep: 6
+Omega event: workflow.checkpointed {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: 6,
+  nodeId: undefined
+}
+Checkpoint saved: finished Superstep: 6
+Omega event: workflow.finished {
+  workflowRunId: 'workflow_run_4b04f0f5-bf01-4bec-a3a8-7a965154c151',
+  superstep: undefined,
+  nodeId: undefined
+}
+
+Workflow status: succeeded
+Morning report: {
+  "generatedAt": "2026-12-22T15:18:43.975Z",
+  "scout": {
+    "project": "sample-project",
+    "totalTests": 4,
+    "investigations": [
+      {
+        "testName": "PaymentServiceTest.shouldProcessPayment",
+        "totalAttempts": 2,
+        "failures": 1,
+        "passes": 1,
+        "classification": "potentially_flaky",
+        "errors": [
+          "Connection timeout while connecting to payment gateway"
+        ]
+      },
+      {
+        "testName": "OrderServiceTest.shouldCreateOrder",
+        "totalAttempts": 1,
+        "failures": 1,
+        "passes": 0,
+        "classification": "consistently_failing",
+        "errors": [
+          "NullPointerException at OrderService.java:42"
+        ]
+      }
+    ]
+  },
+  "reproduction": {
+    "totalAttempts": 5,
+    "passes": 2,
+    "failures": 3,
+    "failureRate": 0.6,
+    "classification": "potentially_flaky",
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 1\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 2,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 2\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 3,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 3\n",
+        "stderr": "Simulated connection timeout\n"
+      },
+      {
+        "attempt": 4,
+        "status": "passed",
+        "exitCode": 0,
+        "stdout": "Executing test attempt 4\nTest passed successfully\n",
+        "stderr": ""
+      },
+      {
+        "attempt": 5,
+        "status": "failed",
+        "exitCode": 1,
+        "stdout": "Executing test attempt 5\n",
+        "stderr": "Simulated connection timeout\n"
+      }
+    ]
+  },
+  "rootCause": {
+    "totalAttempts": 5,
+    "failureRate": 0.6,
+    "findings": [
+      {
+        "errorSignature": "Simulated connection timeout",
+        "occurrences": 3,
+        "failedAttempts": [
+          1,
+          3,
+          5
+        ],
+        "hypothesis": "Possible network or external service instability",
+        "recommendation": "Check service availability, network latency and timeout configuration."
+      }
+    ]
+  },
+  "repair": {
+    "status": "skipped",
+    "reason": "No actionable application-code hypothesis was found."
+  },
+  "quality": {
+    "status": "passed",
+    "exitCode": 0,
+    "stdout": "\n> flaketrace@1.0.0 test\n> node --test ./tests/payment-service.test.mjs\n\n✔ missing payment returns an empty string (1.8153ms)\n✔ successful payment keeps the existing completion message (0.2867ms)\n✔ non-success payment uppercases its message (0.224ms)\n✔ non-success payment with missing message returns an empty string (1.5054ms)\n✔ non-success payment with null message returns an empty string (0.3337ms)\n✔ non-success payment with undefined message returns an empty string (0.2484ms)\nℹ tests 6\nℹ suites 0\nℹ pass 6\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 183.1311\n",
+    "stderr": "",
+    "error": null
+  }
+}
+Full investigation finished { status: 'succeeded' }
+[2026-12-22T15:18:44.096Z] Cycle 21: exit=0, qualityPassed=true, signal=null
+[2026-12-22T17:49:45.174Z] Six-hour session finished.
+[2026-12-22T17:49:45.269Z] Cycles: 21; successful: 21; failed: 0
